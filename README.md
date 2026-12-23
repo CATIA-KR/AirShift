@@ -4,7 +4,7 @@
 
 근무표 파일을 한 번 등록하면 날짜를 눌러 같은 시간에 출근하는 동료와 함께 쉬는 사람을 볼 수 있습니다. 작업계획서 제출 여부도 달력에서 확인하세요.
 
-**[최신 버전 다운로드](https://github.com/CATIA-KR/AirShift/releases/latest)**　·　[설치 방법 보기](#install)
+**[최신 버전 다운로드](https://raw.githubusercontent.com/CATIA-KR/AirShift/downloads/AirShift-v0.2.53-%EC%84%A4%EC%B9%98-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.apk)**　·　[설치 방법 보기](#install)
 
 ## 앱 화면
 
@@ -25,8 +25,8 @@ Galaxy S25에서 촬영한 화면입니다. 맨 위 달력 그림에는 예시 �
 ### 1. GitHub에서 설치 파일 받기
 
 1. 휴대폰 브라우저에서 **CATIA-KR / AirShift** 저장소를 여세요. 로그인은 필요 없습니다.
-2. [최신 버전](https://github.com/CATIA-KR/AirShift/releases/latest)을 열고 아래쪽 **Assets**를 펼치세요.
-3. 이름이 **AirShift**로 시작하고 **.apk**로 끝나는 파일을 누르세요. Source code 압축 파일은 설치할 수 없습니다.
+2. [최신 버전 다운로드](https://raw.githubusercontent.com/CATIA-KR/AirShift/downloads/AirShift-v0.2.53-%EC%84%A4%EC%B9%98-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.apk)를 누르세요.
+3. **AirShift-v0.2.53-설치-업데이트.apk** 파일을 저장하세요.
 4. 다운로드가 끝나면 알림에서 파일을 누르세요. 알림이 사라졌다면 갤럭시 **내 파일 → 다운로드**에서 찾으세요.
 
 ### 2. 설치할 수 없다는 안내가 뜰 때
@@ -55,7 +55,7 @@ Play 프로텍트는 계속 켜 두세요. 검사 안내가 항상 표시되지�
 
 #### 1. 다운로드한 파일과 출처 확인
 
-[공식 최신 릴리스](https://github.com/CATIA-KR/AirShift/releases/latest)의 **Assets**에서 받은 AirShift APK인지 확인하세요. 이전에 받은 파일이 여러 개라면 릴리스의 버전 번호와 파일명을 대조하세요.
+[공식 최신 릴리스](https://github.com/CATIA-KR/AirShift/releases/latest)의 **설치·업데이트 파일 다운로드**에서 받은 AirShift APK인지 확인하세요. 이전에 받은 파일이 여러 개라면 릴리스의 버전 번호와 파일명을 대조하세요.
 
 <img src="guide/galaxy-source.jpg" width="270" alt="갤럭시에서 인증되지 않은 출처의 앱 설치를 권장하지 않는다는 안내">
 
