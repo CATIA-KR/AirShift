@@ -49,7 +49,7 @@ Play 프로텍트는 계속 켜 두세요. 검사 안내가 항상 표시되지�
 <a id="galaxy-install"></a>
 
 <details>
-<summary><picture><img align="middle" width="445" src="guide/install-text.svg" alt="보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요."></picture></summary>
+<summary><picture><img align="absmiddle" width="445" src="guide/install-text.svg" alt="보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요."></picture></summary>
 
 아래는 Galaxy에서 표시되는 화면 예시입니다. 기종과 Android 버전에 따라 순서나 문구가 다를 수 있습니다.
 
