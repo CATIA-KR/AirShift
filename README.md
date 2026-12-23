@@ -4,7 +4,7 @@
 
 근무표 파일을 한 번 등록하면 날짜를 눌러 같은 시간에 출근하는 동료와 함께 쉬는 사람을 볼 수 있습니다. 작업계획서 제출 여부도 달력에서 확인하세요.
 
-**[최신 APK 받기](https://github.com/CATIA-KR/AirShift/releases/latest)**　·　[설치 방법 보기](#install)
+**[최신 버전 다운로드](https://github.com/CATIA-KR/AirShift/releases/latest)**　·　[설치 방법 보기](#install)
 
 ## 앱 화면
 
@@ -22,7 +22,7 @@ Galaxy S25에서 촬영한 화면입니다. 맨 위 달력 그림에는 예시 �
 
 그림은 절차를 설명한 예시입니다. 휴대폰과 Android 버전에 따라 문구와 순서가 달라질 수 있습니다.
 
-### 1. GitHub에서 APK 받기
+### 1. GitHub에서 설치 파일 받기
 
 1. 휴대폰 브라우저에서 **CATIA-KR / AirShift** 저장소를 여세요. 로그인은 필요 없습니다.
 2. [최신 버전](https://github.com/CATIA-KR/AirShift/releases/latest)을 열고 아래쪽 **Assets**를 펼치세요.
