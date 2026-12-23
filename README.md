@@ -18,7 +18,7 @@ Galaxy S25에서 촬영한 화면입니다. 맨 위 달력 그림에는 예시 �
 <a id="install"></a>
 ## 처음 설치하기
 
-![APK 다운로드부터 출처 허용 해제까지 4단계](install.svg)
+<img src="install.svg" width="480" alt="APK 다운로드부터 출처 허용 해제까지 4단계">
 
 그림은 절차를 설명한 예시입니다. 휴대폰과 Android 버전에 따라 문구와 순서가 달라질 수 있습니다.
 
@@ -49,7 +49,7 @@ Play 프로텍트는 계속 켜 두세요. 검사 안내가 항상 표시되지�
 <a id="galaxy-install"></a>
 
 <details>
-<summary><picture><img width="420" src="guide/install-button.svg" alt="보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요."></picture></summary>
+<summary><picture><img width="445" src="guide/install-text.svg" alt="보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요."></picture></summary>
 
 아래는 Galaxy에서 표시되는 화면 예시입니다. 기종과 Android 버전에 따라 순서나 문구가 다를 수 있습니다.
 
