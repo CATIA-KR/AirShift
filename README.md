@@ -4,7 +4,7 @@
 
 근무표 파일을 한 번 등록하면 날짜를 눌러 같은 시간에 출근하는 동료와 함께 쉬는 사람을 볼 수 있습니다. 작업계획서 제출 여부도 달력에서 확인하세요.
 
-**[최신 APK 받기](https://github.com/CATIA-KR/AirShift-Releases/releases/latest)**　·　[설치 방법 보기](#install)
+**[최신 APK 받기](https://github.com/CATIA-KR/AirShift/releases/latest)**　·　[설치 방법 보기](#install)
 
 ## 앱 화면
 
@@ -24,8 +24,8 @@ Galaxy S25에서 촬영한 화면입니다. 맨 위 달력 그림에는 예시 �
 
 ### 1. GitHub에서 APK 받기
 
-1. 휴대폰 브라우저에서 **CATIA-KR / AirShift-Releases** 저장소를 여세요. 로그인은 필요 없습니다.
-2. [최신 버전](https://github.com/CATIA-KR/AirShift-Releases/releases/latest)을 열고 아래쪽 **Assets**를 펼치세요.
+1. 휴대폰 브라우저에서 **CATIA-KR / AirShift** 저장소를 여세요. 로그인은 필요 없습니다.
+2. [최신 버전](https://github.com/CATIA-KR/AirShift/releases/latest)을 열고 아래쪽 **Assets**를 펼치세요.
 3. 이름이 **AirShift**로 시작하고 **.apk**로 끝나는 파일을 누르세요. Source code 압축 파일은 설치할 수 없습니다.
 4. 다운로드가 끝나면 알림에서 파일을 누르세요. 알림이 사라졌다면 갤럭시 **내 파일 → 다운로드**에서 찾으세요.
 
@@ -46,7 +46,34 @@ Galaxy S25에서 촬영한 화면입니다. 맨 위 달력 그림에는 예시 �
 
 Play 프로텍트는 계속 켜 두세요. 검사 안내가 항상 표시되지는 않습니다. [Google Play 프로텍트 도움말](https://support.google.com/googleplay/answer/2812853?hl=ko) · [Android 앱 설치 도움말](https://support.google.com/android/answer/9457058?hl=ko)
 
-[갤럭시 설치 화면 3장과 단계별 안내 보기 ↓](#galaxy-install)
+<a id="galaxy-install"></a>
+
+<details>
+<summary><picture><img width="420" src="guide/install-button.svg" alt="보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요."></picture></summary>
+
+아래는 Galaxy에서 표시되는 화면 예시입니다. 기종과 Android 버전에 따라 순서나 문구가 다를 수 있습니다.
+
+#### 1. 다운로드한 파일과 출처 확인
+
+[공식 최신 릴리스](https://github.com/CATIA-KR/AirShift/releases/latest)의 **Assets**에서 받은 AirShift APK인지 확인하세요. 이전에 받은 파일이 여러 개라면 릴리스의 버전 번호와 파일명을 대조하세요.
+
+<img src="guide/galaxy-source.jpg" width="270" alt="갤럭시에서 인증되지 않은 출처의 앱 설치를 권장하지 않는다는 안내">
+
+**앱 설치가 권장되지 않음**은 스토어 밖에서 받은 앱에 대한 출처 안내입니다. 출처가 불분명하면 **설치 안 함**을 누르세요. 직접 받은 공식 파일인지 확인했고 기기 정책상 설치가 허용된 경우에만 설치를 계속하세요.
+
+#### 2. Google Play 프로텍트 검사
+
+<img src="guide/play-scan.jpg" width="270" alt="AirShift 앱 검사 권장됨과 앱 검사 버튼"> <img src="guide/play-details.jpg" width="270" alt="세부정보 더보기를 펼친 Play 프로텍트 검사 안내">
+
+**앱 검사 권장됨**이 나타나면 파란색 **앱 검사**를 누르세요. **세부정보 더보기**를 펼치면 검사 절차를 읽을 수 있습니다. 검사 과정에서 앱 정보가 Google로 전송됩니다. **검사 없이 설치**는 선택하지 마세요.
+
+#### 3. 결과 확인 후 설치
+
+위협이 발견되지 않으면 **설치** 또는 **업데이트**를 누르세요. 검사가 실패하면 네트워크 연결을 확인하고 다시 시도하세요. 유해 앱 경고나 설치 차단이 표시되면 설치를 중단하고 배포자에게 알려 주세요.
+
+설치를 위해 임시로 허용한 출처는 휴대폰 설정에서 다시 끄세요. [Google Play 프로텍트 안내](https://support.google.com/googleplay/answer/2812853?hl=ko)
+
+</details>
 
 ### 4. 설치 후 정리하고 시작하기
 
@@ -73,34 +100,3 @@ v0.2.49부터 처음 설치하면 암호 입력 없이 업무 기본값을 불�
 달력 상단의 **공지**를 누르면 최신 공지를 확인합니다. 앱 실행과 정기 갱신 때 새 공지를 확인하고 같은 내용에는 알림을 반복하지 않습니다. 절전 상태와 네트워크에 따라 지연될 수 있습니다.
 
 공지 게시 권한은 저장소 관리자가 관리합니다. 공지는 공개되므로 직원 이름, 사번, 업무 링크 등은 올리지 마세요.
-
-<a id="galaxy-install"></a>
-
-## 갤럭시 설치 화면 안내
-
-<details>
-<summary>보안 사항 확인한 경우 다음과 같은 앱 설치 방법을 시도하세요.</summary>
-
-아래는 Galaxy에서 표시되는 화면 예시입니다. 기종과 Android 버전에 따라 순서나 문구가 다를 수 있습니다.
-
-#### 1. 다운로드한 파일과 출처 확인
-
-[공식 최신 릴리스](https://github.com/CATIA-KR/AirShift-Releases/releases/latest)의 **Assets**에서 받은 AirShift APK인지 확인하세요. 이전에 받은 파일이 여러 개라면 릴리스의 버전 번호와 파일명을 대조하세요.
-
-<img src="guide/galaxy-source.jpg" width="270" alt="갤럭시에서 인증되지 않은 출처의 앱 설치를 권장하지 않는다는 안내">
-
-**앱 설치가 권장되지 않음**은 스토어 밖에서 받은 앱에 대한 출처 안내입니다. 출처가 불분명하면 **설치 안 함**을 누르세요. 직접 받은 공식 파일인지 확인했고 기기 정책상 설치가 허용된 경우에만 설치를 계속하세요.
-
-#### 2. Google Play 프로텍트 검사
-
-<img src="guide/play-scan.jpg" width="270" alt="AirShift 앱 검사 권장됨과 앱 검사 버튼"> <img src="guide/play-details.jpg" width="270" alt="세부정보 더보기를 펼친 Play 프로텍트 검사 안내">
-
-**앱 검사 권장됨**이 나타나면 파란색 **앱 검사**를 누르세요. **세부정보 더보기**를 펼치면 검사 절차를 읽을 수 있습니다. 검사 과정에서 앱 정보가 Google로 전송됩니다. **검사 없이 설치**는 선택하지 마세요.
-
-#### 3. 결과 확인 후 설치
-
-위협이 발견되지 않으면 **설치** 또는 **업데이트**를 누르세요. 검사가 실패하면 네트워크 연결을 확인하고 다시 시도하세요. 유해 앱 경고나 설치 차단이 표시되면 설치를 중단하고 배포자에게 알려 주세요.
-
-설치를 위해 임시로 허용한 출처는 휴대폰 설정에서 다시 끄세요. [Google Play 프로텍트 안내](https://support.google.com/googleplay/answer/2812853?hl=ko)
-
-</details>
